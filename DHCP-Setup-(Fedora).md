@@ -1,7 +1,9 @@
 It was only two files...
 
 **sudo vim /etc/sysconfig/network-scripts/ifcfg-<ethernet>**
+
 Make sure the following is included:
+
 `BOOTPROTO=static`
 `IPADDR=10.240.100.1`
 `NETMASK=255.255.255.0`
@@ -10,7 +12,9 @@ Make sure the following is included:
 `ONBOOT=yes`
 
 **sudo vim /etc/dhcp/dhcpd.conf**
+
 This is the whole file:
+
 `ddns-update-style interim;`
 
 `allow booting;`
