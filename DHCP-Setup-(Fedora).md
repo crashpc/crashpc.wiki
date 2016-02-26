@@ -16,14 +16,10 @@ Make sure the following is included:
 This is the whole file:
 
 `ddns-update-style interim;`
-
 `allow booting;`
 `allow bootp;`
-
 `ignore client-updates;`
-
 `set vendorclass = option vendor-class-identifier;`
-
 `subnet 10.240.100.0 netmask 255.255.255.0 {`
 	`option routers	10.240.100.1;`
 	`option subnet-mask	255.255.255.0;`
