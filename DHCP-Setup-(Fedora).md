@@ -4,12 +4,20 @@ It was only two files...
 
 Make sure the following is included:
 
-
+```
+BOOTPROTO=static
+IPADDR=10.240.100.1
+NETMASK=255.255.255.0
+NETWORK=10.240.100.0
+IPV6INIT=no
+ONBOOT=yes
+```
 **sudo vim /etc/dhcp/dhcpd.conf**
 
 This is the whole file:
 
-    `ddns-update-style interim;
+```
+ddns-update-style interim;
 
 allow booting;
 allow bootp;
@@ -26,4 +34,7 @@ subnet 10.240.100.0 netmask 255.255.255.0 {
 	default-lease-time	21600;
 	max-lease-time	43200;
 	next-server	10.240.100.1
-}`
+}
+```
+
+    
